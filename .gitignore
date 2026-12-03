@@ -1,1 +1,16 @@
-
+# dépendances (reconstruites par npm 
+install)
+node_modules/
+# secrets : mots de passe, clés
+.env
+# bases de données locales
+*.db
+# Fichier spécifique demandé
+catalog.mjs
+# Fichiers système et logs courants
+.DS_Store
+Thumbs.db
+*.log
+# Fichiers de configuration / paquets
+package.json
+package-lock.json
