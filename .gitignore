@@ -14,3 +14,4 @@ Thumbs.db
 # Fichiers de configuration / paquets
 package.json
 package-lock.json
+stock.mjs
